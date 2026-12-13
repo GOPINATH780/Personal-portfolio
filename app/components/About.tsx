@@ -26,7 +26,7 @@ export default function About() {
     <section className="section-padding" id="about">
       <div className="container">
         <div className="section-heading">
-          <span>ABOUT ME</span>
+          <span> ABOUT ME</span>
           <h2>More Than Just <span>Code.</span></h2>
           <p>A little introduction about my journey and passion.</p>
         </div>

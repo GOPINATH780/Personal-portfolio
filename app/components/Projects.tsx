@@ -29,7 +29,7 @@ const projects = [
     description: "Developed a food delivery application with user authentication, menu browsing, cart management, and order processing.",
     tech: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "MongoDB"],
     liveLink: "YOUR_FOODIESERVES_LINK",
-    image: "/images/foodieserves.png",
+    image: "/images/Royalbites.png",
   },
 ];
 
