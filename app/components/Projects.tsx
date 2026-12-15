@@ -24,11 +24,11 @@ const projects = [
   },
   {
     number: "03",
-    title: "FoodieServes",
+    title: "RoyalBites",
     category: "Food Order Application",
     description: "Developed a food delivery application with user authentication, menu browsing, cart management, and order processing.",
     tech: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "MongoDB"],
-    liveLink: "YOUR_FOODIESERVES_LINK",
+    liveLink: "https://royal-bites-app.netlify.app/",
     image: "/images/Royalbites.png",
   },
 ];
